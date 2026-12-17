@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    padding: 30px;
+}
+
+/* 1. Button Hover Transition */
+.btn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: green;
+}
+
+/* 2. Infinite Keyframe Animation */
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    color: white;
+    text-align: center;
+    line-height: 100px;
+    margin-top: 40px;
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
