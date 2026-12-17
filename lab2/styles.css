@@ -1,0 +1,43 @@
+/* 1, 2 & 4: Common box model styling */
+.box {
+    width: 100px;
+    height: 60px;
+    padding: 10px;         /* 2. Inner spacing */
+    margin: 10px;          /* 2. Outer spacing */
+    border-radius: 12px;   /* 4. Rounded corners */
+}
+
+/* 1. Colored borders */
+.red { border: 3px solid red; }
+.green { border: 3px solid green; }
+.blue { border: 3px solid blue; }
+
+/* 3. Display comparisons */
+.block {
+    display: block;
+}
+
+.inline {
+    display: inline;
+}
+
+.inline-block {
+    display: inline-block;
+}
+
+/* 5. Box-sizing comparisons */
+.content-box {
+    box-sizing: content-box;
+    width: 200px;
+    padding: 20px;
+    border: 5px solid purple;
+    margin: 10px;
+}
+
+.border-box {
+    box-sizing: border-box;
+    width: 200px;
+    padding: 20px;
+    border: 5px solid orange;
+    margin: 10px;
+}
