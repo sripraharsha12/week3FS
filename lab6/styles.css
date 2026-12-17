@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* CSS Grid for overall gallery layout */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+/* Flexbox for individual image caption/details */
+.caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
