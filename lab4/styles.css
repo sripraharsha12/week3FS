@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* 1. Horizontal Navbar */
+.navbar {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: navy;
+}
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+}
+
+.navbar li a:hover {
+    background-color: gray;
+}
+
+.content {
+    padding: 20px;
+}
+
+/* 2. Responsive Media Query (600px or less) */
+@media (max-width: 600px) {
+    .navbar li {
+        display: block;
+        border-bottom: 1px solid white;
+    }
+}
