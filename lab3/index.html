@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Positioning & Float</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 4. Fixed Header -->
+    <header class="fixed-header">
+        CSS Positioning & Float Lab (Fixed Header - Stays Visible on Scroll)
+    </header>
+
+    <div class="container">
+
+        <!-- 1. Static vs Relative Positioning -->
+        <h2>1. Static vs Relative Positioning</h2>
+        <div class="box static-box">
+            <strong>position: static</strong> (Default: stays in normal flow, ignores top/left)
+        </div>
+        <div class="box relative-box">
+            <strong>position: relative</strong> (Shifted 15px down and 40px right from its normal spot)
+        </div>
+        <div class="box static-box">
+            <strong>position: static</strong> (Normal box below)
+        </div>
+
+        <!-- 2. Float Image Left of Paragraph -->
+        <h2>2. Floating Image Left</h2>
+        <div class="float-container">
+            <img src="images.jpg" alt="Profile Image">
+            <p>
+                <strong>Float Demonstration:</strong> The image on the left uses <code>float: left</code>, 
+                allowing this paragraph text to wrap neatly alongside it. In CSS, floating removes an element 
+                from normal vertical stacking and pushes it to the left or right edge of its container. Once 
+                the paragraph text extends past the bottom edge of the image, it naturally flows back underneath 
+                to fill the full width of the box.
+            </p>
+        </div>
+
+        <!-- 3. Two-Column Layout (Relative Parent + Absolute Sidebar) -->
+        <h2>3. Two-Column Layout (Absolute Sidebar)</h2>
+        <div class="layout-parent">
+            <aside class="sidebar">
+                <h3>Sidebar</h3>
+                <p><code>position: absolute</code></p>
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </aside>
+            <main class="main-content">
+                <h3>Fluid Content Area</h3>
+                <p>
+                    This main content area adjusts smoothly to the browser width, while the sidebar on the 
+                    left is pinned using <code>position: absolute</code> inside a parent container set to 
+                    <code>position: relative</code>.
+                </p>
+            </main>
+        </div>
+
+        <!-- Extra height to demonstrate Fixed Header while scrolling -->
+        <div class="scroll-demo">
+            <p>↓ Scroll down to verify the Fixed Header remains locked at the top of the screen ↓</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* 4. Fixed Header */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Main wrapper pushed down below fixed header */
+.container {
+    max-width: 900px;
+    margin: 75px auto 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+h2 {
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    color: #0f172a;
+}
+
+/* 1. Static vs Relative Boxes */
+.box {
+    width: 60%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.static-box {
+    position: static;
+    top: 50px; /* Ignored because position is static */
+    left: 50px;
+    background-color: #e2e8f0;
+    border-left: 5px solid #64748b;
+}
+
+.relative-box {
+    position: relative;
+    top: 15px;  /* Moves down 15px */
+    left: 40px; /* Moves right 40px */
+    background-color: #fef08a;
+    border-left: 5px solid #eab308;
+}
+
+/* 2. Float Image */
+.float-container {
+    overflow: auto; /* Clearfix so container wraps around floated image */
+    background-color: #f8fafc;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+.float-container img {
+    float: left;
+    width: 220px; /* Keeps image neat and well-proportioned */
+    height: auto;
+    margin-right: 18px;
+    border-radius: 5px;
+}
+
+/* 3. Two-Column Layout */
+.layout-parent {
+    position: relative; /* Reference point for absolute sidebar */
+    border: 2px solid #334155;
+    border-radius: 5px;
+    min-height: 180px;
+    background-color: #ffffff;
+}
+
+.sidebar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #dbeafe;
+    padding: 15px;
+    box-sizing: border-box;
+    border-right: 1px solid #93c5fd;
+}
+
+.main-content {
+    margin-left: 180px; /* Offsets content so sidebar doesn't overlap it */
+    padding: 15px 20px;
+    line-height: 1.6;
+}
+
+/* Extra space for scrolling */
+.scroll-demo {
+    height: 500px;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f1f5f9;
+    text-align: center;
+    color: #64748b;
+}
