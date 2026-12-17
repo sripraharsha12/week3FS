@@ -1,0 +1,49 @@
+/* 2. Element selector: colors all <p> tags */
+p {
+    color: darkslategray;
+    font-family: Arial, sans-serif;
+}
+
+/* 3. ID selector: styles the unique <div> */
+#special-box {
+    background-color: #e8f4f8;
+    border: 2px solid #2980b9;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+/* 4. Class selector: styles specific <li> items */
+.highlight {
+    color: crimson;
+    font-weight: bold;
+}
+
+/* 5. Attribute selector: styles links containing "http" */
+a[href*="http"] {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 6a. Pseudo-class (:hover): changes link on mouse hover */
+a:hover {
+    text-decoration: underline;
+    color: darkorange;
+}
+
+/* 6b. Pseudo-element (::first-letter): enlarges first letter of paragraphs */
+p::first-letter {
+    font-size: 150%;
+    font-weight: bold;
+}
+
+/* 7. Pseudo-class (:nth-child): colors every even <li> background */
+li:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+/* 8. Pseudo-element (::before): adds a symbol before <h2> headings */
+h2::before {
+    content: "★ ";
+    color: gold;
+}
