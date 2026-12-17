@@ -1,0 +1,70 @@
+/* 5. Google Font applied to whole page */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 30px;
+}
+
+/* Text Transform Examples */
+.main-title {
+    text-align: center;
+    text-transform: uppercase;
+    color: navy;
+}
+
+.sub-title {
+    text-transform: capitalize;
+}
+
+.lower-title {
+    text-transform: lowercase;
+    color: darkslategray;
+}
+
+/* 2. Font Properties */
+.font-demo {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* 3. Text Decoration Examples */
+.underline-text {
+    text-decoration: underline solid blue 2px;
+}
+
+.overline-text {
+    text-decoration: overline solid green 2px;
+}
+
+.strike-text {
+    text-decoration: line-through solid red 2px;
+}
+
+/* 3. Text Align Examples */
+.left-text {
+    text-align: left;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.right-text {
+    text-align: right;
+}
+
+.justify-text {
+    text-align: justify;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+/* 4. Letter and Word Spacing */
+.spacing-demo {
+    letter-spacing: 3px;
+    word-spacing: 12px;
+    background-color: #eef;
+    padding: 10px;
+}
